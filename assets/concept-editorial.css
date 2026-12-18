@@ -571,3 +571,132 @@ button:focus-visible {
   .home .cat-card,.home .cat-card-image img,.home .cat-home-all { transition: none !important; }
   .home .cat-card:hover,.home .ph-item:hover { transform: none !important; }
 }
+
+
+/* ============================================================
+   HOMEPAGE — visual refinement pass 02
+   Sharper hierarchy, calmer hero proportions and responsive
+   collection cards. No content, route or product-data changes.
+   ============================================================ */
+.home .ph-shell {
+  position: relative;
+  overflow: hidden;
+  background: #172d40;
+}
+.home .ph-hero {
+  position: relative;
+  min-height: clamp(420px, 43vw, 590px);
+  isolation: isolate;
+}
+.home .ph-copy {
+  max-width: min(46%, 590px);
+  padding-top: clamp(38px, 5vw, 76px);
+  padding-bottom: clamp(42px, 5vw, 72px);
+}
+.home .ph-copy h1,
+.home .ph-copy .ph-title {
+  font-size: clamp(42px, 5.4vw, 76px);
+  line-height: 1.12;
+  letter-spacing: .055em;
+  text-wrap: balance;
+}
+.home .ph-copy p {
+  max-width: 460px;
+  font-size: clamp(13px, 1vw, 15px);
+  line-height: 2.05;
+  letter-spacing: .035em;
+}
+.home .ph-copy .ph-kicker,
+.home .ph-copy .ph-eyebrow {
+  letter-spacing: .2em;
+}
+.home .ph-cta {
+  min-height: 50px;
+  padding: 0 28px;
+  background: linear-gradient(135deg,#bd9855,#9b7138);
+  color: #fff9ed;
+  border: 1px solid rgba(245,220,169,.72);
+  box-shadow: 0 12px 28px -18px rgba(0,0,0,.7);
+  transition: transform .28s ease, box-shadow .28s ease, filter .28s ease;
+}
+.home .ph-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 32px -18px rgba(0,0,0,.65);
+  filter: brightness(1.06);
+}
+.home .ph-cta2 {
+  color: rgba(250,244,232,.9);
+  border-bottom: 1px solid rgba(228,203,145,.55);
+}
+.home .ph-ring {
+  opacity: .86;
+  filter: drop-shadow(0 16px 34px rgba(8,18,27,.22));
+}
+.home .ph-els {
+  filter: drop-shadow(0 22px 36px rgba(8,18,27,.2));
+}
+.home .bn-grid {
+  padding-top: 26px;
+  padding-bottom: 28px;
+}
+.home .bn-cell {
+  padding: 0 18px;
+}
+.home .philosophy {
+  padding-top: clamp(48px, 5vw, 72px);
+  padding-bottom: clamp(54px, 6vw, 84px);
+}
+.home .ph-intro {
+  margin-bottom: clamp(30px, 3.4vw, 48px);
+}
+.home .ph-item {
+  min-height: 174px;
+  padding: 14px 30px 24px;
+}
+.home .ph-item p {
+  line-height: 2;
+}
+.home .categories-home {
+  padding-top: clamp(42px, 4.8vw, 68px);
+  padding-bottom: clamp(56px, 6vw, 88px);
+}
+.home .cat-list {
+  gap: clamp(8px, 1vw, 14px);
+}
+.home .cat-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 18px -16px rgba(40,31,20,.4);
+}
+.home .cat-card-image {
+  aspect-ratio: 1 / 1.04;
+}
+.home .cat-card-copy {
+  min-height: 112px;
+  padding: 15px 13px 18px;
+}
+.home .cat-card-title {
+  font-size: clamp(14px, 1.15vw, 17px);
+}
+.home .cat-card-count {
+  letter-spacing: .06em;
+}
+@media (max-width: 900px) {
+  .home .ph-hero { min-height: 480px; }
+  .home .ph-copy { max-width: 54%; }
+}
+@media (max-width: 700px) {
+  .home .ph-hero { min-height: 560px; }
+  .home .ph-copy {
+    max-width: 100%;
+    padding-top: 36px;
+    padding-bottom: 26px;
+  }
+  .home .ph-copy h1,
+  .home .ph-copy .ph-title {
+    font-size: clamp(38px, 10vw, 54px);
+  }
+  .home .ph-copy p { max-width: 94%; }
+  .home .ph-els { max-width: 78%; }
+  .home .bn-cell { padding: 0 8px; }
+  .home .cat-card-copy { min-height: 104px; }
+}
