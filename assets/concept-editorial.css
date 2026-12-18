@@ -787,3 +787,24 @@ button:focus-visible {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Corrective visual pass: remove the artificial polygon mountain layers.
+   Let the existing photographic hero asset remain visible until the Krea
+   cinematic background is ready. */
+.home .ph-hero {
+  background: #263b49;
+}
+.home .ph-bg {
+  opacity: .88 !important;
+  filter: saturate(.82) contrast(1.04) !important;
+}
+.home .ph-hero::before,
+.home .ph-hero::after {
+  content: none !important;
+  display: none !important;
+}
+.home .ph-wash {
+  opacity: .28 !important;
+  background: linear-gradient(90deg,rgba(13,29,43,.48) 0%,rgba(13,29,43,.12) 58%,rgba(13,29,43,.04) 100%) !important;
+}
